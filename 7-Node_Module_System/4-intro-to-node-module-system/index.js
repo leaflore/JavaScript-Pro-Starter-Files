@@ -1,0 +1,1 @@
+const isPrime = require('./utility.js');
