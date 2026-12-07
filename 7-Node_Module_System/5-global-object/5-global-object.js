@@ -46,3 +46,11 @@ console.log(process.exit);
 // process.cwd
 console.log(process.cwd());
 
+// Custom Global Objects
+// You can create your own global objects by adding properties to the global object
+
+global.myConfig = {
+    apiUrl: 'https://api.example.com',
+    port: 3000
+};
+console.log(global.myConfig.apiUrl);
