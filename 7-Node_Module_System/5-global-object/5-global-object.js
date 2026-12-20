@@ -54,3 +54,20 @@ global.myConfig = {
     port: 3000
 };
 console.log(global.myConfig.apiUrl);
+
+// Global Object Summary
+// The global object in Node.js is `global`.
+// You can add your own properties to it and access built-in global functions.
+// Remember to use the global object responsibly to avoid polluting the global 
+// namespace.
+
+// Active Recall
+
+// 1. What is the global object in Node.js?
+// Answer: The global object in Node.js is `global`.
+
+// 2. How can you add a custom property to the global object?
+// Answer: You can add a custom property by assigning it to `global`, e.g., `global.myVar = 'value';`.
+
+// 3. Name some built-in global functions in Node.js.
+// Answer: Some built-in global functions include `setTimeout`, `setInterval`, `clearTimeout`, `clearInterval`, `setImmediate`, `clearImmediate`, `process.nextTick`, and `process.exit`.
