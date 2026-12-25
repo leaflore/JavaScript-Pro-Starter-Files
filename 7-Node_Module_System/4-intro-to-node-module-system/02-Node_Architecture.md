@@ -13,7 +13,7 @@ requests.
 Each browswer comes with it's own javascript engine
 
 Microsoft Edge -> Chakra
-Firefox -> SpiderMoney
+Firefox -> SpiderMonkey
 Google Chrome -> V8
 
 ## Document Object Model (DOM)

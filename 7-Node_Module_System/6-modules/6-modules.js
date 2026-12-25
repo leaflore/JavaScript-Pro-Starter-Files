@@ -48,3 +48,27 @@ setTimeout(() => {
     clearInterval(intervalId);
     console.log('Interval cleared, not more time updates.');
 }, 5000);
+
+// ----- Active Recall -----
+/*
+    Question 1: How do global objects differ in scope and behavior between
+    browsers-based JavaScript and Node.js JavaScript environments?
+
+    Answer 1: In browsers-based JavaScript, the global object is `window`, 
+    and global variables and functions are properties of `window`. In 
+    Node.js, the global object is `global`, and variables declared with 
+    `let` or `const` are not automatically added to the global scope. Global 
+    functions like `setTimeout` are available in both environments, but their 
+    behavior and scope differ based on the environment.
+
+    Question 2. What are the best practices for using global functions and variables
+    in JavaScript to maintain code quality and avoid conflicts?
+
+    Answer 2: Global functions and variables should be used sparingly to 
+    avoid conflicts and maintain code quality. It's best to encapsulate 
+    functionality within modules and only expose what is necessary. When 
+    using global variables, explicitly attach them to the global object and 
+    ensure they have unique names to prevent accidental overwrites.
+
+    
+*/
